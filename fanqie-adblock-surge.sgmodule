@@ -1,0 +1,10 @@
+#!name=番茄小说/短剧去广告补充
+#!desc=基于2026-12-25/26 Loon与iPad Surge请求记录中未被拦截的广告域名，只拦精确域名。与现有番茄去广告模块并存；出现黑屏卡加载停用即可还原。
+#!author=Muse
+#!version=0.1.0
+
+[Rule]
+DOMAIN,ads5-normal-lf.zijieapi.com,REJECT
+DOMAIN,zlink.ugsdk.cn,REJECT
+DOMAIN,ca.iadsdk.apple.com,REJECT
+DOMAIN,dig.bdurl.net,REJECT

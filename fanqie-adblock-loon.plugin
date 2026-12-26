@@ -1,0 +1,12 @@
+#!name=番茄小说/短剧去广告补充 v0.1
+#!desc=基于2026-12-25 Loon请求记录（119条）中尚未被现有插件拦截的广告域名做的测试版，只拦精确域名，不拦整个后缀。与现有「番茄小说去广告」插件并存使用；如出现黑屏、卡加载或金币奖励异常，停用本插件即可还原。
+#!author=Muse
+#!version=0.1.0
+
+[Rule]
+# 字节广告接口（记录中未被拦）
+DOMAIN,ads5-normal-lf.zijieapi.com,REJECT
+# 广告 SDK（记录中未被拦）
+DOMAIN,zlink.ugsdk.cn,REJECT
+# Apple 广告 SDK（记录中未被拦；如影响其他 App 的广告奖励，可单独删掉这一行）
+DOMAIN,ca.iadsdk.apple.com,REJECT
